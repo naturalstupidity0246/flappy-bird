@@ -11,12 +11,26 @@ config_version=5
 [application]
 
 config/name="flappy bird"
+run/main_scene="uid://dhmhhoo7512la"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=864
+window/size/viewport_height=936
 
 [dotnet]
 
 project/assembly_name="flappy bird"
+
+[input]
+
+fly={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":1,"position":Vector2(400, 14),"global_position":Vector2(409, 62),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":true,"script":null)
+]
+}
 
 [physics]
 
@@ -24,6 +38,7 @@ project/assembly_name="flappy bird"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
